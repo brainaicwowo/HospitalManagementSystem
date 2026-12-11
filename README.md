@@ -1,85 +1,40 @@
-# 🩸 BloodDonationHub
+# 🏥 HospitalManagementSystem
 
-A full-stack web application designed to connect blood donors with individuals in need of blood, streamlining the process of finding and requesting blood donations.
+[![Java](https://img.shields.io/badge/Java-17-orange?style=for-the-badge&logo=openjdk)](https://www.oracle.com/java/)
+[![Spring Boot](https://img.shields.io/badge/Spring%20Boot-3.x-brightgreen?style=for-the-badge&logo=spring)](https://spring.io/projects/spring-boot)
+[![Database](https://img.shields.io/badge/Database-H2%20In--Memory-blue?style=for-the-badge)](https://www.h2database.com/)
+[![License](https://img.shields.io/badge/License-MIT-lightgrey?style=for-the-badge)](LICENSE)
 
-## Features
+A full-stack web application designed to streamline hospital operations, connecting patients, doctors, and administrators to manage appointments, medical records, and department workflows efficiently.
 
-  * **Donor Registration:** Donors can register with their name, contact details, and blood group.
-  * **Blood Requests:** Requesters can submit an urgent request for a specific blood group for a patient.
-  * **Live Donor Count:** The homepage displays a real-time count of available donors for each blood type.
-  * **Dynamic Matching:**
-      * Donors are notified of requests that match their blood type.
-      * Requesters receive updates when matching donors are found.
-  * **Simple Dashboards:** Separate, easy-to-use dashboards for both donors and requesters to view their information and notifications.
+---
 
------
+## 📋 Table of Contents
 
-## Technology Stack
+- [Features](#-features)
+- [Technology Stack](#-technology-stack)
+- [Getting Started](#-getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Installation & Running](#installation--running)
+- [API Endpoints](#-api-endpoints)
+- [Database Console](#-database-console)
+- [Contributing](#-contributing)
 
-  * **Backend:**
-      * Java 17
-      * Spring Boot (Spring Web, Spring Data JPA)
-      * Maven for dependency management
-  * **Database:**
-      * H2 In-Memory Database
-  * **Frontend:**
-      * HTML5
-      * CSS3
-      * Vanilla JavaScript
+---
 
------
+## ✨ Features
 
-## Getting Started
+- **Patient Registration & Profiles:** Patients can register with their personal details, contact information, medical history, and emergency contacts.
+- **Appointment Scheduling:** Patients can book, reschedule, or cancel appointments with doctors across various departments.
+- **Live Availability & Bed/Doctor Status:** The homepage displays real-time doctor availability and open ward/bed counts across departments.
+- **Dynamic Notifications & Updates:**
+  - Doctors are notified of newly booked or updated patient appointments.
+  - Patients receive status updates for appointment confirmations, prescriptions, and lab reports.
+- **Role-Based Dashboards:** Separate, easy-to-use dashboards for patients, doctors, and administrators to view schedules, medical records, and hospital metrics.
 
-Follow these instructions to get a copy of the project up and running on your local machine for development and testing.
+---
 
-### Prerequisites
+## 🛠️ Technology Stack
 
-Make sure you have the following software installed on your computer:
-
-  * **Java Development Kit (JDK) 17** or later
-  * **Apache Maven**
-  * **Git** for version control
-
-### Installation & Running
-
-1.  **Clone the repository:**
-    Open your terminal and run the following command:
-
-    ```bash
-    git clone https://github.com/brainaicwowo/BloodDonationHub.git
-    ```
-
-2.  **Navigate to the project directory:**
-
-    ```bash
-    cd BloodDonationHub
-    ```
-
-3.  **Run the application:**
-    Use the Maven wrapper to build and run the Spring Boot application.
-
-    ```bash
-    ./mvnw spring-boot:run
-    ```
-
-    The backend server will start on port `8080`.
-
-4.  **Access the application:**
-    Open your favorite web browser and navigate to:
-    **`http://localhost:8080`**
-
------
-
-## API Endpoints
-
-The application exposes the following RESTful endpoints:
-
-| Method | Endpoint         | Description                   |
-| :----- | :--------------- | :---------------------------- |
-| `POST` | `/api/donors`    | Registers a new donor.        |
-| `GET`  | `/api/donors`    | Retrieves a list of all donors. |
-| `POST` | `/api/requests`  | Creates a new blood request.  |
-| `GET`  | `/api/requests`  | Retrieves a list of all requests. |
-
-You can also view the H2 in-memory database console by navigating to `http://localhost:8080/h2-console` and using the credentials from the `application.properties` file.
+- **Backend:**
+  - Java 17
